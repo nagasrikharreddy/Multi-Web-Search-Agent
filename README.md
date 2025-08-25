@@ -1,4 +1,4 @@
-# 🌐 Multi-Search Agent (FastAPI + LangChain + OpenAI)
+# 🌐 Multi-Web Search Agent (FastAPI + LangChain + OpenAI)
 
 An AI-powered search agent that combines:
 - 🔎 **Wikipedia Search**
